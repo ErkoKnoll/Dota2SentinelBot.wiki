@@ -27,3 +27,8 @@ Configuration files reside in Dota2SentineHost/Config directory. There are 2 fil
 For generating a magic number needed for lobby bot credentials [read more here](https://github.com/ThorConzales/Dota2SentinelBot/wiki/Generating-magic-number).
 
 Games already come pre-configured for **Overthrow** and **Dota 10vs10**. However if they will receive an update you need to update following parameters: **customGameMode**, **customGameCrc** and **customGameTimestamp**. If they are out of date nobody will be able your your lobby from public listing, only via the chat lobby link that the bot shares. To get those values you have to [capture and inspect Steam network](https://github.com/ThorConzales/Dota2SentinelBot/wiki/Sniffing-Steam-network-protocol). Config file contains additional comments exactly where you can expect to find those parameters.
+
+## Running the bot ##
+Once you are finished with the configuration you can try starting it up by launching Dota2SentinelHost/Dota2SentinelHost.exe which will launch a Kestrel web server. If everything was configured correctly you will only see default Kestrel log, informing you that the server is now running on some specific port and log files will appear.
+
+If you don't see any exceptions in the console and see some logs are being produced then it means you have succeeded and you can [start using the bot](https://github.com/ThorConzales/Dota2SentinelBot/wiki/How-to-use).
