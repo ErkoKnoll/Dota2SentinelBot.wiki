@@ -10,4 +10,4 @@ Join the custom game's public channel or private channel if you configured it as
 
 * **!shutdown** - Shuts down the bot gracefully, only available for admins.
 
-[Read more here](https://www.reddit.com/r/Dota2Sentinel/comments/4ru1v1/about_sentinel_bot/) (Outdated Reddit post when I initially launched the bot). 
+[Read more here](https://www.reddit.com/r/Dota2Sentinel/comments/4ru1v1/about_sentinel_bot/) (outdated Reddit post when I initially launched the bot). 
