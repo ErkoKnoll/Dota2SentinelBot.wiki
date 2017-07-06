@@ -8,7 +8,7 @@ You can either build both of the projects or download them (built for 64 bit Win
 If you are running the project from Visual Studio Debug mode then bot stays in silent mode and won't make any noise in game lobbies. If not then place those binaries in separate folders. [Read here more](https://github.com/ThorConzales/Dota2SentinelBot/wiki/Building-the-bot) for building the bot.
 
 ## Database setup ## 
-You need to download and install Postgres SQL database. Once installed you have to create a blank database.
+You need to download and install Postgres SQL database. Once installed you have to create a blank database. Tables are created automatically.
 
 ## Preparing Steam users ## 
 Next step is to find 2 Steam users. Both of them must have Steam Guard disabled. 
