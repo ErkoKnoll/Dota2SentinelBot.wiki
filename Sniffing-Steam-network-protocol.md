@@ -1,4 +1,4 @@
-In order to build bots such as Sentinel Bot one has to mimic behavior of the default client. Steam network protocol is built on top of [Protocol Buffers](https://developers.google.com/protocol-buffers/) which simplifies things a lot.
+In order to build bots such as Sentinel Bot one has to mimic behavior of the native client. Steam network protocol is built on top of [Protocol Buffers](https://developers.google.com/protocol-buffers/) which simplifies things a lot.
 
 [SteamKit2](https://github.com/SteamRE/SteamKit) library which this bot also uses provides low level APIs for communicating with Steam network without having to need to reverse engineer the protocol yourself. But it does not provide high level APIs for specific Dota 2 commands. Those commands you have to reproduce yourself by sniffing Steam network.
 
