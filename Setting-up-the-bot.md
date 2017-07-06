@@ -39,7 +39,7 @@ If you don't see any exceptions in the console and see some logs are being produ
 Project should be published as self contained app but in case there are some runtime problems try installing .NET Core Runtime 1.1 or newer.
 
 ## Running as a service on Windows ##
-There are couple of options for running it as Windows Service:
+There are couple of options for running it as a service:
 * Wrapping it with some service wrapper such as: [nssm](http://nssm.cc/)
 * [Modifying the project to run as windows service](https://docs.microsoft.com/en-us/aspnet/core/hosting/windows-service).
 * [Running inside the IIS](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis)
