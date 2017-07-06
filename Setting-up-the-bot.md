@@ -2,7 +2,7 @@ Before running the bot you have to set it up and configure it.
 
 A lot of it is already configured but some critical steps you have to do yourself.
 
-## Setting up binaries ## 
+## Setting up the binaries ## 
 2 set of binaries are required: **Dota2SentinelHost** and **Dota2LobbyBot**
 You can either build both of the projects or download them (built for 64 bit Windows7/Windows Server 2008 R2 and up): [Dota2SentinelHost](https://github.com/ThorConzales/Dota2SentinelBot/releases/download/v1.0.0/Dota2SentinelHost.zip) and [Dota2LobbyBot](https://github.com/ThorConzales/Dota2SentinelBot/releases/download/v1.0.0/Dota2SentinelLobbyBot.zip).
 If you are running the project from Visual Studio Debug mode then bot stays in silent mode and won't make any noise in game lobbies. If not then place those binaries in separate folders. [Read here more](https://github.com/ThorConzales/Dota2SentinelBot/wiki/Building-the-bot) for building the bot.
