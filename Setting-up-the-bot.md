@@ -34,3 +34,12 @@ Once you are finished with the configuration you can try starting it up by launc
 If you don't see any exceptions in the console and see some logs are being produced then it means you have succeeded and you can [start using the bot](https://github.com/ThorConzales/Dota2SentinelBot/wiki/How-to-use).
 
 Project should be published as self contained app but in case there are some runtime problems try installing .NET Core Runtime 1.1 or newer.
+
+## Running as a service on Windows ##
+There are couple of options for running it as Windows Service:
+* Wrapping it with some service wrapper such as: [nssm](http://nssm.cc/)
+* [Modifying the project to run as windows service](https://docs.microsoft.com/en-us/aspnet/core/hosting/windows-service).
+* [Running inside the IIS](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis)
+
+## Auto-restarting ## 
+Sometimes it may happen that the steam client times out without reconnecting and for such cases you should build some auto restating mechanism that detect if there is no activity and then restarts the service. [Example](https://github.com/ThorConzales/Dota2SentinelBot/blob/master/Dota2SentinelExtras/Dota2SentinelServiceChecker.ps1) where service is being restarted when there has been no log files written in half an hour.
