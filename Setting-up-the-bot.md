@@ -32,3 +32,5 @@ Games already come pre-configured for **Overthrow** and **Dota 10vs10**. However
 Once you are finished with the configuration you can try starting it up by launching Dota2SentinelHost/Dota2SentinelHost.exe which will launch a Kestrel web server. If everything was configured correctly you will only see default Kestrel log, informing you that the server is now running on some specific port and log files will appear.
 
 If you don't see any exceptions in the console and see some logs are being produced then it means you have succeeded and you can [start using the bot](https://github.com/ThorConzales/Dota2SentinelBot/wiki/How-to-use).
+
+Project should be published as self contained app but in case there are some runtime problems try installing .NET Core Runtime 1.1 or newer.
