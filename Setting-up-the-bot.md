@@ -45,4 +45,4 @@ There are couple of options for running it as a service:
 * [Running inside the IIS](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis)
 
 ## Auto-restarting ## 
-Sometimes it may happen that the steam client times out without reconnecting and for such cases you should build some auto restating mechanism that detects if there is no activity and then restarts the service. [Example](https://github.com/ThorConzales/Dota2SentinelBot/blob/master/Dota2SentinelExtras/Dota2SentinelServiceChecker.ps1) where service is being restarted when there has been no log files written in more than half an hour.
+Sometimes it may happen that the steam client times out without reconnecting and for such cases you should build auto restating mechanism that detects if there is no activity and then restarts the service. [Example](https://github.com/ThorConzales/Dota2SentinelBot/blob/master/Dota2SentinelExtras/Dota2SentinelServiceChecker.ps1) where service is being restarted when there has been no log files written in more than half an hour.
